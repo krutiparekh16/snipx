@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SnipX privacy policy</title>
+  <link rel="icon" href="icon128.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="icon128.png" alt="">SnipX</a>
+    <nav><a href="./">Home</a></nav>
+  </header>
+
+  <main class="doc">
+    <h1>Privacy policy</h1>
+    <p class="muted">Effective December 7, 2026</p>
+
+    <p>SnipX is a Chrome extension that expands text shortcuts into saved snippets. This policy explains what data SnipX handles and where it goes. In short: <strong>your snippets belong to you, they're stored in your browser and (if you sign in) in your own account, and the developer of SnipX never receives them.</strong></p>
+
+    <h2>Data SnipX stores</h2>
+    <ul>
+      <li><strong>Your snippets and folders</strong>, including their labels, shortcuts and text, plus your theme preference. These are stored in your browser's extension storage on your computer.</li>
+      <li><strong>Your sign-in details</strong>, if you sign in: your account email address and an access token, stored in your browser so SnipX can sync your snippets.</li>
+    </ul>
+
+    <h2>Signing in with Google</h2>
+    <p>If you choose "Continue with Google", SnipX requests these permissions:</p>
+    <ul>
+      <li><code>openid</code> and <code>email</code>: to know which Google account you signed in with and show its email address in SnipX.</li>
+      <li><code>drive.appdata</code>: to save your snippets in a hidden application data folder in your own Google Drive. This folder is private to SnipX. SnipX cannot see, open or change any other files in your Google Drive.</li>
+    </ul>
+    <p>Your snippets travel directly between your browser and Google. They never pass through any server run by the developer of SnipX.</p>
+    <p>SnipX's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. SnipX uses Google user data only to provide its snippet-sync feature. It does not sell it, use it for advertising, or let anyone read it.</p>
+
+    <h2>Signing in with GitHub</h2>
+    <p>If you choose "Continue with GitHub", SnipX requests the <code>gist</code> permission and saves your snippets in a secret gist on your own GitHub account. Secret gists aren't listed publicly, but anyone who has a gist's exact link can view it.</p>
+
+    <h2>What SnipX reads on websites</h2>
+    <ul>
+      <li>To detect shortcuts, SnipX looks at the text you type in text boxes, on your computer only. Nothing you type is recorded, stored or sent anywhere.</li>
+      <li>On linkedin.com, to fill in <code>{firstname}</code>, SnipX reads the name shown on the page (for example a profile heading or a message thread title) at the moment you expand a snippet. That name is inserted into your text and not stored or sent anywhere.</li>
+      <li><code>{clipboard}</code> reads your clipboard only when a snippet that contains it is expanded, if your browser allows it.</li>
+    </ul>
+
+    <h2>AI Write</h2>
+    <p>The AI Write button uses Chrome's built-in AI model, which runs entirely on your computer. Your prompts and text are not sent to the developer or to any external AI service by SnipX.</p>
+
+    <h2>What SnipX does not do</h2>
+    <ul>
+      <li>No analytics, tracking, cookies or advertising.</li>
+      <li>No selling or sharing of your data with anyone.</li>
+      <li>No servers operated by the developer that receive your data.</li>
+    </ul>
+
+    <h2>Deleting your data</h2>
+    <ul>
+      <li><strong>On your computer:</strong> sign out of SnipX or remove the extension. Removing it deletes everything SnipX stored in your browser.</li>
+      <li><strong>In Google Drive:</strong> open Google Drive → Settings → Manage apps → SnipX → Options → <em>Delete hidden app data</em>. To remove SnipX's access entirely, visit <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li><strong>On GitHub:</strong> delete the gist named <code>snipx-data.json</code> and revoke SnipX under GitHub Settings → Applications.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>SnipX is not directed at children under 13 and does not knowingly collect their data.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions? Email <a href="mailto:krutiparekh16@gmail.com">krutiparekh16@gmail.com</a>.</p>
+  </main>
+
+  <footer>
+    <span>SnipX</span>
+    <a href="./">Home</a>
+    <a href="mailto:krutiparekh16@gmail.com">Contact</a>
+  </footer>
+</body>
+</html>
