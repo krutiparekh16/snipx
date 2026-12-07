@@ -1,8 +1,8 @@
 {
-  "version": "1.5",
+  "version": "2.1",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "Bold, italic, underline and strikethrough now show up in Instagram, Messenger and X chats",
-    "Line breaks in those chats no longer risk sending the message early"
+    "Easier to find: \"Add starter AI prompts\" is now a button at the top of the sidebar",
+    "Facebook Messenger, Instagram and X chat fixes from 2.0"
   ]
 }
