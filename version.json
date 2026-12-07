@@ -1,8 +1,9 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "Easier to find: \"Add starter AI prompts\" is now a button at the top of the sidebar",
-    "Facebook Messenger, Instagram and X chat fixes from 2.0"
+    "New: AI shortcuts (/fix, /reply, /tldr, /translate…) that write right in the text box, using your own free Gemini key. Set up with the ✨ AI button.",
+    "New: \"Forgot your password?\" links on the sign-in screen",
+    "AI is optional: everything else works without a key"
   ]
 }
