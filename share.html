@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shared SnipX snippets</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="icon128.png">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .share-card { max-width: 640px; margin: 24px auto; }
+    .snips { display: flex; flex-direction: column; gap: 10px; margin: 16px 0; }
+    .snip { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .snip-top { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+    .snip-top .sc { margin-left: auto; font: 600 12px ui-monospace, Menlo, monospace; background: var(--badge-bg); color: var(--accent); padding: 3px 7px; border-radius: 5px; }
+    .snip pre { white-space: pre-wrap; font: 14px/1.5 inherit; font-family: inherit; color: var(--muted); margin: 6px 0 0; max-height: 7.5em; overflow: hidden; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn-add { border: none; cursor: pointer; font: inherit; }
+    .msg { color: var(--muted); font-size: 14px; }
+    .err { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="./"><img src="icon128.png" alt="">SnipX</a>
+    <nav><a href="./">Get SnipX</a></nav>
+  </header>
+
+  <main class="share-card">
+    <h1 id="title">Shared snippets</h1>
+    <p class="msg" id="sub">Someone shared SnipX snippets with you.</p>
+    <div class="snips" id="list"></div>
+    <div class="actions">
+      <button class="download btn-add" id="snipx-add" style="margin-top:0">Add to SnipX</button>
+      <span class="msg" id="status"></span>
+    </div>
+  </main>
+
+  <script>
+    (async () => {
+      const $ = (id) => document.getElementById(id);
+      const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+      const data = new URLSearchParams(location.hash.slice(1)).get("s");
+      if (!data) {
+        $("title").textContent = "Nothing to show";
+        $("sub").textContent = "This link doesn't contain any snippets. Ask the sender to copy the share link again.";
+        $("snipx-add").hidden = true;
+        return;
+      }
+      try {
+        const bin = atob(data.replace(/-/g, "+").replace(/_/g, "/"));
+        const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+        const text = await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"))).text();
+        const share = JSON.parse(text);
+        const snippets = share.snippets || [];
+        const folder = share.folders && share.folders[0];
+        $("title").textContent = folder ? `Folder: ${folder.name}` : snippets.length === 1 ? snippets[0].label : "Shared snippets";
+        $("sub").textContent = `${snippets.length} snippet${snippets.length === 1 ? "" : "s"} shared with you. Add them to SnipX, then type the shortcut anywhere.`;
+        $("list").innerHTML = snippets.map((s) => `
+          <div class="snip">
+            <div class="snip-top">${s.icon ? esc(s.icon) : ""}<span>${esc(s.label)}</span><span class="sc">${esc(s.shortcut)}</span></div>
+            <pre>${esc(s.text || "")}</pre>
+          </div>`).join("");
+      } catch {
+        $("title").textContent = "This link is damaged";
+        $("sub").innerHTML = "It may have been cut off when it was copied. Ask the sender to copy the share link again.";
+        $("sub").classList.add("err");
+        $("snipx-add").hidden = true;
+        return;
+      }
+      // The SnipX extension marks this page when it's installed; it handles the click.
+      setTimeout(() => {
+        if (document.documentElement.dataset.snipx !== "installed") {
+          $("status").innerHTML = 'You need SnipX first: <a href="./">download it here</a>, then reopen this link.';
+          $("snipx-add").addEventListener("click", () => { location.href = "./"; });
+        } else {
+          $("snipx-add").addEventListener("click", () => { $("status").textContent = "Opening SnipX…"; });
+        }
+      }, 800);
+    })();
+  </script>
+</body>
+</html>
