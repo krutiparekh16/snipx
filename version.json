@@ -1,10 +1,10 @@
 {
-  "version": "2.15",
+  "version": "2.16",
   "download": "https://kkrutiparekh.com/snipx-download",
   "notes": [
-    "New: buy Pro right from SnipX: Upgrade to Pro opens the plans page ($9 a month, $90 a year, or $29 lifetime)",
-    "Pro switches on by itself after you pay: sign in with the email you paid with (takes up to 10 minutes)",
-    "Already paid? Click the plan badge, then \"I've paid: refresh\"",
-    "Side-by-side SnipX list next to Claude's / menu (from 2.14)"
+    "7-day refund policy: if a payment is refunded, that account goes back to the Free plan",
+    "Pro now re-confirms your plan at least every 14 days (automatic when you're online)",
+    "Buy Pro right from SnipX: Upgrade to Pro opens the plans page",
+    "Already paid? Click the plan badge, then \"I've paid: refresh\""
   ]
 }
