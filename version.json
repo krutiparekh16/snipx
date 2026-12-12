@@ -1,11 +1,11 @@
 {
-  "version": "2.7",
+  "version": "2.8",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
+    "New: update SnipX from inside the dashboard. Download, replace the folder, then click Reload SnipX",
+    "New: \"Check for updates\" in the sidebar and in Settings → Account",
+    "Clearer Pro prices: $3.49 per month, or $35.88 per year",
     "New: cleaner dashboard. Search sits at the top, and one click on a card opens it",
-    "Support is now thesidedeskbykruti@gmail.com",
-    "New: $29 lifetime deal for SnipX Pro: pay once, use forever",
-    "New: suggestions while typing: type / and pick a snippet (your most used today come first)",
-    "New: Settings with Options (sound, confetti, date format), Usage stats and Account"
+    "Support is now thesidedeskbykruti@gmail.com"
   ]
 }
