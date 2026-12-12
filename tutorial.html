@@ -7,7 +7,13 @@
   <meta name="description" content="A 2-minute animated walkthrough: install SnipX, create a snippet, and use it anywhere you type.">
   <link rel="icon" href="icon128.png">
   <link rel="stylesheet" href="style.css">
+  <script>if (/[?&]embed\b/.test(location.search)) document.documentElement.classList.add("embed");</script>
   <style>
+    /* ?embed=1: just the player, for showing the demo inside another page */
+    .embed body { background: transparent; }
+    .embed header.top, .embed footer, .embed .tut h1, .embed .tut .sub, .embed .guide, .embed .stage .download, .embed .stage .muted { display: none !important; }
+    .embed .tut { padding: 0; max-width: none; }
+    .embed .player { box-shadow: none; }
     .tut { max-width: 920px; margin: 0 auto; padding: 8px 16px 40px; }
     .tut h1 { font-size: clamp(26px, 5vw, 36px); margin: 12px 0 4px; letter-spacing: -0.02em; }
     .tut .sub { color: var(--muted); margin: 0 0 18px; }
@@ -307,7 +313,7 @@
       },
       {
         title: "You're ready!",
-        text: "Download SnipX, sign in, and create your first snippet. It takes about two minutes.",
+        text: document.documentElement.classList.contains("embed") ? "Install SnipX, sign in, and create your first snippet. It takes about two minutes." : "Download SnipX, sign in, and create your first snippet. It takes about two minutes.",
         async play(id) {
           html(`<div class="center"><img src="icon128.png" width="64" style="border-radius:16px" alt="">
             <div class="big">Create your first snippet</div>
