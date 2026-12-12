@@ -7,7 +7,7 @@
   <meta name="description" content="A 2-minute animated walkthrough: install SnipX, create a snippet, and use it anywhere you type.">
   <link rel="icon" href="icon128.png">
   <link rel="stylesheet" href="style.css">
-  <script>if (/[?&]embed\b/.test(location.search)) document.documentElement.classList.add("embed");</script>
+  <script>if (/[?&]embed\b/.test(location.search)) document.documentElement.classList.add("embed"); else location.replace("https://kkrutiparekh.com/snipx");</script>
   <style>
     /* ?embed=1: just the player, for showing the demo inside another page */
     .embed body { background: transparent; }
@@ -105,7 +105,7 @@
     <div class="guide">
       <h2>The short version</h2>
       <ol>
-        <li><a href="SnipX.zip" download>Download SnipX.zip</a>, unzip it, open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and pick the <code>snipx</code> folder. Keep Developer mode on.</li>
+        <li><a href="https://kkrutiparekh.com/snipx-download" target="_top">Get SnipX.zip</a> (we email it to you), unzip it, open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, click <strong>Load unpacked</strong> and pick the <code>snipx</code> folder. Keep Developer mode on.</li>
         <li>Click the SnipX icon in Chrome's toolbar (pin it via the 🧩 puzzle icon) and <strong>sign in</strong> with Google or GitHub.</li>
         <li>Click <strong>+ New Snippet</strong>: give it a label, a shortcut like <code>/hi</code>, and the text.</li>
         <li>Go to any website, click in a text box and type <code>/hi</code>. It turns into your text.</li>
@@ -317,7 +317,7 @@
         async play(id) {
           html(`<div class="center"><img src="icon128.png" width="64" style="border-radius:16px" alt="">
             <div class="big">Create your first snippet</div>
-            <a class="download" href="SnipX.zip" download style="margin-top:4px">Download SnipX</a>
+            <a class="download" href="https://kkrutiparekh.com/snipx-download" target="_top" style="margin-top:4px">Download SnipX</a>
             <div class="muted" style="font-size:14px">Questions? <a href="mailto:thesidedeskbykruti@gmail.com">Email us</a></div></div>`);
           await sleep(6000, id);
         }
