@@ -1,9 +1,11 @@
 {
-  "version": "2.2",
+  "version": "2.5",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "New: AI shortcuts (/fix, /reply, /tldr, /translate…) that write right in the text box, using your own free Gemini key. Set up with the ✨ AI button.",
-    "New: \"Forgot your password?\" links on the sign-in screen",
-    "AI is optional: everything else works without a key"
+    "New: $29 lifetime deal for SnipX Pro: pay once, use forever",
+    "New: suggestions while typing: type / and pick a snippet (your most used today come first)",
+    "New: Settings with Options (sound, confetti, date format), Usage stats and Account",
+    "New: Trash: deleted snippets and folders can be restored for 30 days",
+    "New: cleaner dashboard with + New snippet and + Folder buttons"
   ]
 }

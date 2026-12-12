@@ -15,15 +15,21 @@
 
   <main class="doc">
     <h1>Privacy policy</h1>
-    <p class="muted">Effective December 8, 2026</p>
+    <p class="muted">Effective December 11, 2026</p>
 
-    <p>SnipX is a Chrome extension that expands text shortcuts into saved snippets. This policy explains what data SnipX handles and where it goes. In short: <strong>your snippets belong to you, they're stored in your browser and (if you sign in) in your own account, and the developer of SnipX never receives them.</strong></p>
+    <p>SnipX is a Chrome extension that expands text shortcuts into saved snippets. This policy explains what data SnipX handles and where it goes. In short: <strong>your snippets belong to you, they're stored in your browser and (if you sign in) in your own account, and the developer of SnipX never receives them.</strong> The developer does keep a simple record of who has signed in and who has paid (see below).</p>
 
     <h2>Data SnipX stores</h2>
     <ul>
       <li><strong>Your snippets and folders</strong>, including their labels, shortcuts and text, plus your theme preference. These are stored in your browser's extension storage on your computer.</li>
       <li><strong>Your sign-in details</strong>, if you sign in: your account email address and an access token, stored in your browser so SnipX can sync your snippets.</li>
     </ul>
+
+    <h2>Your SnipX account record</h2>
+    <p>When you sign in, SnipX sends your account identity to the developer's SnipX account service (a Google Apps Script run by the developer) so it can record that you use SnipX and whether you have a paid plan. It stores: your email address (or GitHub username), whether you used Google or GitHub, your name if GitHub provides it, when you first and last signed in, how many times you've signed in, your SnipX version, and your plan and paid-until date. To confirm it's really you, SnipX sends your sign-in token along; the service checks it with Google or GitHub and does not store it. Your snippets are never sent there.</p>
+
+    <h2>Payments</h2>
+    <p>Pro is paid through Razorpay. Razorpay handles your card or payment details; the developer only receives the payment record (amount, date, payment ID and the email you paid with) and uses it to mark your account as Pro until the end of the period you paid for. When a paid period ends, your account returns to the Free plan's limits. Your snippets are not deleted.</p>
 
     <h2>Signing in with Google</h2>
     <p>If you choose "Continue with Google", SnipX requests these permissions:</p>
@@ -59,7 +65,7 @@
     <ul>
       <li>No analytics, tracking, cookies or advertising.</li>
       <li>No selling or sharing of your data with anyone.</li>
-      <li>No servers operated by the developer that receive your data.</li>
+      <li>No servers operated by the developer that receive your snippets. (Only your account record, below, is kept.)</li>
       <li>No AI processing unless you add your own Gemini key and use an AI shortcut.</li>
     </ul>
 
@@ -67,6 +73,7 @@
     <ul>
       <li><strong>On your computer:</strong> sign out of SnipX or remove the extension. Removing it deletes everything SnipX stored in your browser.</li>
       <li><strong>In Google Drive:</strong> open Google Drive → Settings → Manage apps → SnipX → Options → <em>Delete hidden app data</em>. To remove SnipX's access entirely, visit <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+      <li><strong>Your account record:</strong> email <a href="mailto:krutiparekh16@gmail.com">krutiparekh16@gmail.com</a> and it will be deleted (payment records may be kept as long as the law requires).</li>
       <li><strong>On GitHub:</strong> delete the gist named <code>snipx-data.json</code> and revoke SnipX under GitHub Settings → Applications.</li>
     </ul>
 
