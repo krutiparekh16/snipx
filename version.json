@@ -1,11 +1,10 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "New: update SnipX from inside the dashboard. Download, replace the folder, then click Reload SnipX",
-    "New: \"Check for updates\" in the sidebar and in Settings → Account",
-    "Clearer Pro prices: $3.49 per month, or $35.88 per year",
-    "New: cleaner dashboard. Search sits at the top, and one click on a card opens it",
-    "Support is now thesidedeskbykruti@gmail.com"
+    "Fixed: typing / now shows your snippets in Gmail and every other text box, not only the ones you used today",
+    "New: type / plus part of a name (like /than) to find a snippet by its name",
+    "New plans: Free (5 snippets), Save ($3.49/month or $35.88/year), Pro with AI ($9/month or $90/year), and the $29 lifetime deal",
+    "AI shortcuts and AI Write are now part of Pro"
   ]
 }
