@@ -1,10 +1,10 @@
 {
-  "version": "2.12",
+  "version": "2.13",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "Fixed: shortcuts expand in Perplexity, Claude and other chat apps with modern editors",
-    "New: SnipX checks each snippet really appeared, and retries another way if a site ignored it",
-    "Fixed: the expansion sound plays on websites",
+    "Fixed: picking a snippet from the / list now expands in Claude.ai and similar chat boxes",
+    "Fixed: shortcuts expand in Perplexity, Claude and other modern chat apps",
+    "SnipX checks each snippet really appeared, and retries another way if a site ignored it",
     "Plans: Free (5 snippets), Pro with AI ($9 per month or $90 per year), and the $29 lifetime deal"
   ]
 }
