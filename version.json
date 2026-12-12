@@ -1,10 +1,9 @@
 {
-  "version": "2.9",
+  "version": "2.10",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "Fixed: typing / now shows your snippets in Gmail and every other text box, not only the ones you used today",
-    "New: type / plus part of a name (like /than) to find a snippet by its name",
-    "New plans: Free (5 snippets), Save ($3.49/month or $35.88/year), Pro with AI ($9/month or $90/year), and the $29 lifetime deal",
-    "AI shortcuts and AI Write are now part of Pro"
+    "Simpler plans: Free (5 snippets), Pro with AI ($9 per month or $90 per year), and the $29 lifetime deal (Pro forever)",
+    "Typing / shows your snippets in Gmail and every other text box",
+    "Type / plus part of a name (like /than) to find a snippet by its name"
   ]
 }
