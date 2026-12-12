@@ -1,10 +1,10 @@
 {
-  "version": "2.13",
+  "version": "2.14",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
+    "New: when a site has its own / menu (like Claude), the SnipX list sits beside it so you can read and use both",
+    "With both menus open: Enter and arrows use the site's menu, Tab inserts the SnipX snippet, Alt+arrows move in the SnipX list",
     "Fixed: picking a snippet from the / list now expands in Claude.ai and similar chat boxes",
-    "Fixed: shortcuts expand in Perplexity, Claude and other modern chat apps",
-    "SnipX checks each snippet really appeared, and retries another way if a site ignored it",
     "Plans: Free (5 snippets), Pro with AI ($9 per month or $90 per year), and the $29 lifetime deal"
   ]
 }
