@@ -1,10 +1,10 @@
 {
-  "version": "2.14",
+  "version": "2.15",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "New: when a site has its own / menu (like Claude), the SnipX list sits beside it so you can read and use both",
-    "With both menus open: Enter and arrows use the site's menu, Tab inserts the SnipX snippet, Alt+arrows move in the SnipX list",
-    "Fixed: picking a snippet from the / list now expands in Claude.ai and similar chat boxes",
-    "Plans: Free (5 snippets), Pro with AI ($9 per month or $90 per year), and the $29 lifetime deal"
+    "New: buy Pro right from SnipX: Upgrade to Pro opens the plans page ($9 a month, $90 a year, or $29 lifetime)",
+    "Pro switches on by itself after you pay: sign in with the email you paid with (takes up to 10 minutes)",
+    "Already paid? Click the plan badge, then \"I've paid: refresh\"",
+    "Side-by-side SnipX list next to Claude's / menu (from 2.14)"
   ]
 }
