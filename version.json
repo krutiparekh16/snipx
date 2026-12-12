@@ -1,11 +1,11 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "Fixed: the lifetime deal button now opens the right page",
+    "New: cleaner dashboard. Search sits at the top, and one click on a card opens it",
+    "Support is now thesidedeskbykruti@gmail.com",
     "New: $29 lifetime deal for SnipX Pro: pay once, use forever",
     "New: suggestions while typing: type / and pick a snippet (your most used today come first)",
-    "New: Settings with Options (sound, confetti, date format), Usage stats and Account",
-    "New: Trash: deleted snippets and folders can be restored for 30 days"
+    "New: Settings with Options (sound, confetti, date format), Usage stats and Account"
   ]
 }
