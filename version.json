@@ -1,9 +1,10 @@
 {
-  "version": "2.10",
+  "version": "2.11",
   "download": "https://krutiparekh16.github.io/snipx/SnipX.zip",
   "notes": [
-    "Simpler plans: Free (5 snippets), Pro with AI ($9 per month or $90 per year), and the $29 lifetime deal (Pro forever)",
-    "Typing / shows your snippets in Gmail and every other text box",
-    "Type / plus part of a name (like /than) to find a snippet by its name"
+    "Fixed: shortcuts now expand in Perplexity, Claude and other chat apps with modern editors",
+    "Fixed: the expansion sound now plays on websites (Settings → Options → Expansion sound)",
+    "Multi-line snippets keep their line breaks in these editors",
+    "Plans: Free (5 snippets), Pro with AI ($9 per month or $90 per year), and the $29 lifetime deal"
   ]
 }
