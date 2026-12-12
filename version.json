@@ -1,10 +1,9 @@
 {
-  "version": "2.16",
+  "version": "2.17",
   "download": "https://kkrutiparekh.com/snipx-download",
   "notes": [
-    "7-day refund policy: if a payment is refunded, that account goes back to the Free plan",
-    "Pro now re-confirms your plan at least every 14 days (automatic when you're online)",
-    "Buy Pro right from SnipX: Upgrade to Pro opens the plans page",
-    "Already paid? Click the plan badge, then \"I've paid: refresh\""
+    "Fixes the \"AudioContext was not allowed to start\" warnings on some pages (the expansion sound now waits until you've clicked or typed)",
+    "7-day refund policy: a refunded account goes back to Free",
+    "Buy Pro right from SnipX: Upgrade to Pro opens the plans page"
   ]
 }
