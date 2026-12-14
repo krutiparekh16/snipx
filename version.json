@@ -1,9 +1,9 @@
 {
-  "version": "2.17",
-  "download": "https://kkrutiparekh.com/snipx-download",
+  "version": "2.18",
+  "download": "https://sidedesklabs.com/snipx-download",
   "notes": [
-    "Fixes the \"AudioContext was not allowed to start\" warnings on some pages (the expansion sound now waits until you've clicked or typed)",
-    "7-day refund policy: a refunded account goes back to Free",
-    "Buy Pro right from SnipX: Upgrade to Pro opens the plans page"
+    "Free plan now has unlimited snippets, with 5 expansions a day (resets at midnight)",
+    "Pro and Lifetime: unlimited everything, as before",
+    "SnipX's website moved to sidedesklabs.com"
   ]
 }
