@@ -1,8 +1,8 @@
 {
-  "version": "2.20",
+  "version": "2.21",
   "download": "https://sidedesklabs.com/snipx-download",
   "notes": [
-    "Your license key now saves to your account: sign in on another Chrome profile or computer and Pro comes back by itself",
-    "Fix: snippet suggestions and fill-in forms show on top of pop-up boxes (like LinkedIn's \"Add a note\")"
+    "LinkedIn: if clicking Connect lands on \"This page doesn't exist\", SnipX takes you straight back to the profile",
+    "Your license key now saves to your account, so Pro follows you to other Chrome profiles and computers"
   ]
 }
