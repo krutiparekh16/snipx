@@ -1,8 +1,8 @@
 {
-  "version": "2.19",
+  "version": "2.20",
   "download": "https://sidedesklabs.com/snipx-download",
   "notes": [
-    "Fix: snippet suggestions and fill-in forms now show on top of pop-up boxes (like LinkedIn's \"Add a note\" to an invitation)",
-    "Free plan: unlimited snippets, 5 expansions a day"
+    "Your license key now saves to your account: sign in on another Chrome profile or computer and Pro comes back by itself",
+    "Fix: snippet suggestions and fill-in forms show on top of pop-up boxes (like LinkedIn's \"Add a note\")"
   ]
 }
