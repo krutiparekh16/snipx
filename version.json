@@ -1,9 +1,8 @@
 {
-  "version": "2.18",
+  "version": "2.19",
   "download": "https://sidedesklabs.com/snipx-download",
   "notes": [
-    "Free plan now has unlimited snippets, with 5 expansions a day (resets at midnight)",
-    "Pro and Lifetime: unlimited everything, as before",
-    "SnipX's website moved to sidedesklabs.com"
+    "Fix: snippet suggestions and fill-in forms now show on top of pop-up boxes (like LinkedIn's \"Add a note\" to an invitation)",
+    "Free plan: unlimited snippets, 5 expansions a day"
   ]
 }
