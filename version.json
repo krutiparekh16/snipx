@@ -1,9 +1,9 @@
 {
-  "version": "2.23",
+  "version": "2.24",
   "download": "https://sidedesklabs.com/snipx-download",
   "notes": [
-    "LinkedIn comments: {firstname} now fills in the post author's name, or the name of the person you're replying to",
-    "Snippets sync between your browser profiles every 2 minutes",
-    "LinkedIn: if clicking Connect lands on \"This page doesn't exist\", SnipX takes you back to the profile"
+    "Google sign-in now stays signed in: SnipX renews it in the background instead of asking you to sign in again",
+    "If Google ever needs a nudge, click \"Reconnect Google\" at the top, no account picker needed",
+    "LinkedIn comments: {firstname} fills in the post author's name, or the person you're replying to"
   ]
 }
