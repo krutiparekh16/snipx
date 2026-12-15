@@ -1,8 +1,9 @@
 {
-  "version": "2.21",
+  "version": "2.23",
   "download": "https://sidedesklabs.com/snipx-download",
   "notes": [
-    "LinkedIn: if clicking Connect lands on \"This page doesn't exist\", SnipX takes you straight back to the profile",
-    "Your license key now saves to your account, so Pro follows you to other Chrome profiles and computers"
+    "LinkedIn comments: {firstname} now fills in the post author's name, or the name of the person you're replying to",
+    "Snippets sync between your browser profiles every 2 minutes",
+    "LinkedIn: if clicking Connect lands on \"This page doesn't exist\", SnipX takes you back to the profile"
   ]
 }
