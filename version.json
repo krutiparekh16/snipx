@@ -1,9 +1,9 @@
 {
-  "version": "2.24",
+  "version": "2.25",
   "download": "https://sidedesklabs.com/snipx-download",
   "notes": [
-    "Google sign-in now stays signed in: SnipX renews it in the background instead of asking you to sign in again",
-    "If Google ever needs a nudge, click \"Reconnect Google\" at the top, no account picker needed",
+    "LinkedIn \"New message\" windows: {firstname} now uses the name of the person you picked",
+    "Google sign-in stays signed in: SnipX renews it in the background",
     "LinkedIn comments: {firstname} fills in the post author's name, or the person you're replying to"
   ]
 }
